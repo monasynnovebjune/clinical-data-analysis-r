@@ -73,6 +73,21 @@ Examples include:
 - Which variables are significant predictors of clinical outcomes?
 - Are relationships between variables linear or non-linear?
 
+## Transferable Data Science Concepts
+Although this project uses clinical research data as an example, the analytical workflow is broadly applicable to many data-driven domains.
+
+Examples include:
+- Data cleaning and preprocessing of structured datasets
+- Exploratory data analysis (EDA) to identify trends and patterns
+- Data visualization for communicating insights
+- Correlation analysis and hypothesis testing
+- Predictive modelling using regression techniques
+- Feature evaluation and variable selection
+- Reproducible reporting and analytical workflows
+
+Similar approaches are commonly used in healthcare analytics, business intelligence, customer analytics, public sector analytics, market research, and risk modelling.
+While the example questions focus on clinical biomarkers, the same workflow can be applied to sales data, customer behaviour, operational metrics, survey data, financial data, and other structured datasets.
+
 ## Reproducibility
 All analyses are organized into modular scripts that can be executed sequentially. Intermediate outputs and figures are saved to dedicated directories to support transparent and reproducible analyses.
 
